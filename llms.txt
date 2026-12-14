@@ -1,0 +1,19 @@
+# python-healthtech-sending-domain
+
+> Python healthtech example for one-flow SPF, DKIM, DMARC onboarding and patient appointment reminders.
+
+## What this repository proves
+
+User outcome: A small typed Python service that writes sending records, verifies the domain, and sends a safe appointment reminder.
+Use case: healthtech-domain-onboarding
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient.rotate_dkim`
+
+Infrai capabilities used: dns.record.upsert, dns.domain.get, email.domain.verify, email.domain.rotate_dkim, email.send
+Runnable entry points: `src/demo.py`
+Verification sources: `tests/test_appointment_notifications.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

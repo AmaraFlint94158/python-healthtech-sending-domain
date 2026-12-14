@@ -1,0 +1,1 @@
+"""Healthtech sending-domain example."""
